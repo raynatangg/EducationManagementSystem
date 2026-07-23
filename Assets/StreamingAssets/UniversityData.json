@@ -1,0 +1,16 @@
+{
+    "universities": [
+        {
+            "universityName": "Asia University",
+            "place": "Malaysia",
+            "description": "For Asia",
+            "courses": [
+                {
+                    "subjectName": "Comp Sci",
+                    "period": 2,
+                    "description": "hello world"
+                }
+            ]
+        }
+    ]
+}
